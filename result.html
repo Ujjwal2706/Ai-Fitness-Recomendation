@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Fitness Result</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Your Fitness Report</h1>
+
+<h2>BMI: {{ bmi }}</h2>
+
+<h3>Recommended Workout</h3>
+
+<ul>
+{% for w in workout %}
+<li>{{ w }}</li>
+{% endfor %}
+</ul>
+
+<h3>Recommended Diet</h3>
+
+<ul>
+{% for d in diet %}
+<li>{{ d }}</li>
+{% endfor %}
+</ul>
+
+<a href="/">Back</a>
+
+</div>
+
+</body>
+
+</html>
